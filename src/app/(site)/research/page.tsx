@@ -24,7 +24,7 @@ const ResearchPage = () => {
                   Intense convection
                   </h2>
                   <p className="mb-6 text-sm leading-relaxed text-body-color dark:text-dark-6 sm:mb-8 sm:text-base">
-                  Our group works on various forms of intense atmospheric convection ranging from isolated thunderstorms to organized mesoscale convective systems that span 100&apos;s of km. We particularly focus on tropical convection that leads to heavy rainfall events. Recently, we have started working on lightning in a collaborative project with Prof. S. Ravichandran.
+                  Our group works on various forms of intense atmospheric convection ranging from isolated thunderstorms to organized mesoscale convective systems that span 100&apos;s of km. We particularly focus on tropical convection that leads to heavy rainfall events. 
                   </p>
                 </div>
               </div>
