@@ -31,6 +31,14 @@ const menuData: Menu[] = [
     path: "/publication",
     newTab: false,
   },
+
+   {
+    id: 4.5,
+    title: "Products",
+    path: "/Products",
+    newTab: false,
+  },
+  
   {
     id: 5,
     title: "News",
