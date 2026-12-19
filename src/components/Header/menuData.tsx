@@ -35,7 +35,7 @@ const menuData: Menu[] = [
    {
     id: 4.5,
     title: "Products",
-    path: "/Products",
+    path: "/products",
     newTab: false,
   },
   

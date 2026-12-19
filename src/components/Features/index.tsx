@@ -9,7 +9,7 @@ const Features = () => {
         <SectionTitle
           subtitle="MEET THE PI"
           title="Akshaya Nikumbh, PhD"
-          paragraph="Assistant Professor, Centre for Climate Studies, IIT Bombay<br/><br/><span class='text-black dark:text-white'>The ATMOSPHERIC CONVECTION AND DYNAMICS GROUP at Centre for Climate Studies, IIT Bombay, is led by Akshaya Nikumbh. She joined IIT Bombay as an assistant professor in January, 2024. Prior to joing IIT Bombay, she was a postdoctoral research associate at Princeton University from October 2021- December 2023. She completed her BE in Electronics and Telecommunication from Pune University and her PhD in Atmospheric Science from IISc Bangalore.</span>"
+          paragraph="Assistant Professor, Centre for Climate Studies, IIT Bombay<br/><br/><span class='text-black dark:text-white'>The ATMOSPHERIC CONVECTION AND DYNAMICS GROUP at Centre for Climate Studies, IIT Bombay, is led by Akshaya Nikumbh. She joined IIT Bombay as an assistant professor in January, 2024. Prior to joining IIT Bombay, she was a postdoctoral research associate at Princeton University from October 2021 to December 2023. She completed her BE in Electronics and Telecommunication from Pune University and her PhD in Atmospheric Science from IISc Bangalore.</span>"
           width="900px"
         />
 

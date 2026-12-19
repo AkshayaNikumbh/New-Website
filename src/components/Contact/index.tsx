@@ -26,10 +26,13 @@ const Contact = () => {
     setSubmitStatus("");
 
     try {
-      // Replace these with your EmailJS credentials
-      const serviceId = "YOUR_SERVICE_ID";
-      const templateId = "YOUR_TEMPLATE_ID";
-      const publicKey = "YOUR_PUBLIC_KEY";
+      // EmailJS credentials: set these in Vercel → Settings → Environment Variables
+      const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
+      const templateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
+      const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
+      if (!serviceId || !templateId || !publicKey) {
+        throw new Error("EmailJS is not configured (missing NEXT_PUBLIC_EMAILJS_* variables)");
+      }
 
       await emailjs.send(serviceId, templateId, {
         from_name: formData.fullName,
@@ -121,6 +124,7 @@ const Contact = () => {
                   </label>
                   <input
                     type="text"
+                    id="fullName"
                     name="fullName"
                     value={formData.fullName}
                     onChange={handleChange}
@@ -138,6 +142,7 @@ const Contact = () => {
                   </label>
                   <input
                     type="email"
+                    id="email"
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
@@ -151,15 +156,15 @@ const Contact = () => {
                     htmlFor="phone"
                     className="mb-4 block text-sm text-body-color dark:text-dark-6"
                   >
-                    Phone*
+                    Phone (optional)
                   </label>
                   <input
-                    type="text"
+                    type="tel"
+                    id="phone"
                     name="phone"
                     value={formData.phone}
                     onChange={handleChange}
-                    placeholder="+91 1254 5211 55"
-                    required
+                    placeholder="+91 98765 43210"
                     className="w-full border-0 border-b border-[#f1f1f1] bg-transparent pb-3 text-dark placeholder:text-body-color/60 focus:border-primary focus:outline-none dark:border-dark-3 dark:text-white"
                   />
                 </div>
@@ -171,6 +176,7 @@ const Contact = () => {
                     Message*
                   </label>
                   <textarea
+                    id="message"
                     name="message"
                     value={formData.message}
                     onChange={handleChange}

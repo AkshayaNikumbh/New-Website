@@ -25,6 +25,7 @@ const Header = () => {
   };
   useEffect(() => {
     window.addEventListener("scroll", handleStickyNavbar);
+    return () => window.removeEventListener("scroll", handleStickyNavbar);
   });
 
   // submenu handler
@@ -123,7 +124,7 @@ const Header = () => {
                     : "invisible opacity-0 lg:visible"
                 }`}
               >
-                <ul className="block lg:ml-8 lg:flex lg:gap-x-8 xl:ml-14 xl:gap-x-12">
+                <ul className="block lg:ml-8 lg:flex lg:gap-x-6 lg:whitespace-nowrap xl:ml-14 xl:gap-x-10">
                   {menuData.map((menuItem, index) =>
                     menuItem.path ? (
                       <li key={index} className="group relative">

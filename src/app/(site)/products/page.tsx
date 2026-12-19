@@ -5,20 +5,35 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Products | Atmospheric Convection and Dynamics Group",
   description:
-    "Datasets, Codes and products by the lab",
+    "Datasets, code and products from the lab",
 };
 
-const projectCards = [
+const projectCards: {
+  title: string;
+  funding: string;
+  link?: string;
+  linkLabel?: string;
+}[] = [
   {
     title: "Monsoon Atlas",
-    investigators: "(PI: Akshaya Nikumbh)",
     funding: "Funded by Green Energy and Sustainability Hub, IITB",
-    link: "https://https://www.monsoonatlas.com/",
+    link: "https://www.monsoonatlas.com/",
+  },
+  {
+    title: "MAITRI",
+    funding: "Funded by MOES, India under the project MAITRI",
+    link: "https://github.com/sagarmaske26/MAITRI",
+  },
+  {
+    title: "3D tracking of extreme precipitation events",
+    funding: "Funded by ANRF, DST",
+    link: "https://github.com/Divyansh-yecho/ERE_Tracking/tree/main",
+    linkLabel: "View code on GitHub",
   },
 ];
 
 
-export default function ProjectsPage() {
+export default function ProductsPage() {
   return (
     <main>
       <Breadcrumb pageName="Products"/>
@@ -33,12 +48,19 @@ export default function ProjectsPage() {
                 <h2 className="mb-2 text-lg font-semibold text-gray-900 dark:text-white">
                   {proj.title}
                 </h2>
-                <div className="mb-2 text-[15px] font-medium text-gray-600 dark:text-gray-200">
-                  {proj.investigators}
-                </div>
                 <div className="text-sm font-semibold text-primary dark:text-yellow-200">
                   {proj.funding}
                 </div>
+                {proj.link && (
+                  <Link
+                    href={proj.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-block text-sm font-medium text-primary underline hover:text-primary/80"
+                  >
+                    {proj.linkLabel ?? `Visit ${proj.title}`} &rarr;
+                  </Link>
+                )}
               </div>
             ))}
           </div>

@@ -114,9 +114,9 @@ const Footer = () => {
       <div className="bg-gray-100 py-2">
         <div className="container">
           <div className="text-center">
-            <Link href="#" className="text-primary hover:text-primary/80 text-sm font-medium mr-4">
-            © 2025
-            </Link>
+            <span className="text-primary text-sm font-medium mr-4">
+              © {new Date().getFullYear()}
+            </span>
             <span className="text-gray-400 text-sm">|</span>
             <Link href="https://www.akshayanikumbh.in/" className="text-primary hover:text-primary/80 text-sm font-medium mx-4">
               Akshaya Nikumbh

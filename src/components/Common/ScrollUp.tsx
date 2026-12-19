@@ -3,7 +3,11 @@
 import { useEffect } from "react";
 
 export default function ScrollUp() {
-  useEffect(() => window.document.scrollingElement?.scrollTo(0, 0), []);
+  useEffect(() => {
+    // Braces matter: newer browsers return a Promise from scrollTo, and
+    // React crashes if an effect returns anything other than a cleanup function.
+    window.document.scrollingElement?.scrollTo(0, 0);
+  }, []);
 
   return null;
 }
